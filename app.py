@@ -1,7 +1,7 @@
 import pdfplumber
 from pypdf import PdfReader
 import gradio as gr
-from openai import OpenAI
+from langfuse.openai import OpenAI  # Langfuse-wrapped OpenAI client
 from groq import Groq
 import os
 import json
@@ -15,6 +15,7 @@ if not os.getenv("OPENAI_API_KEY"):
 
 if not os.getenv("GROQ_API_KEY"):
     raise ValueError("GROQ_API_KEY environment variable is required")
+
 
 def push(text):
     requests.post(
