@@ -1,0 +1,7 @@
+pdfplumber
+pypdf
+gradio
+openai
+python-dotenv
+requests
+groq
