@@ -77,7 +77,7 @@ class Me:
         self.name = "Christina Chen"
         self.last_evaluation = None
 
-        reader = PdfReader('profile.pdf')
+        reader = PdfReader('Profile.pdf')
         self.linkedin = ""
 
         for page in reader.pages:
@@ -220,5 +220,3 @@ if __name__ == "__main__":
                 refresh_btn.click(fn=me.get_evaluation_display, outputs=eval_output)
 
         demo.launch()
-
-

@@ -1,3 +1,9 @@
+---
+title: career-chatbot
+app_file: app.py
+sdk: gradio
+sdk_version: 6.2.0
+---
 # Career Chatbot
 
 AI career assistant that answers questions about your LinkedIn profile with factual accuracy evaluation and LLM observability.
